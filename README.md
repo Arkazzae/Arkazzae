@@ -1,4 +1,4 @@
-<p><img src="banner.svg" width="100%" alt="Arkazzae. Black and white tiles with the name in the middle row and drawings of the projects above and below it."></p>
+
 
 # Hi, I'm Patryk
 
